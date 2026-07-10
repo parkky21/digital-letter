@@ -1,0 +1,6 @@
+{
+  "name": "Digital Love Letters",
+  "description": "A Pinterest-styled digital love letter builder and sharing platform with custom envelopes, stamps, wax seals, and background music.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
